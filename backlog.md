@@ -6,6 +6,23 @@
 
 ---
 
+## Decisions Made
+
+Record important choices here as they are confirmed. Each entry should include the decision, the rationale, the date, and who made it. This section is the source of truth for choices that resolve an Open Decision (OD) or shape a phase.
+
+| ID | Decision | Rationale | Date | Owner |
+|---|---|---|---|---|
+| D-01 | Backlog phasing: MVP-first | Deliver the five core executive-facing features first; defer drill-down, CSV export, and CI/CD to a second pass | 2026-12-04 | — |
+| D-02 | Task granularity: story-level (~1–2 days) | Provides enough detail to plan sprints without over-specifying implementation before tech stack is chosen | 2026-12-04 | — |
+| D-03 | Include tech-selection tasks in Phase 1 | Stack is undecided; selection tasks ensure ADR is recorded before any implementation begins | 2026-12-04 | — |
+| D-04 | Confirmed data sources for MVP: Jira, Git, AI telemetry, Excel | CI/CD system is not yet identified; excluded from MVP scope | 2026-12-04 | — |
+| D-05 | Baseline data status: needs confirmation | Pre-adoption data availability is unverified; a Phase 1 task gates the baseline comparison work in Phase 2c | 2026-12-04 | — |
+| D-06 | MVP features: ROI view, delivery metrics, quality/rework, maturity scoring, executive overview | Project drill-down and CSV export deferred to post-MVP | 2026-12-04 | — |
+
+> **How to use this section:** When an Open Decision (see the OD table at the bottom) is resolved, add a row here and update the OD table status. When a significant implementation choice is made during development (e.g. database selected, auth provider chosen), record it here rather than leaving it implicit in commit history.
+
+---
+
 ## MVP Scope
 
 The MVP delivers the five must-have features for the first usable release:
