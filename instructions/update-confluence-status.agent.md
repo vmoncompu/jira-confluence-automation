@@ -1,6 +1,9 @@
 - Apply this workflow when preparing or updating a Confluence page with project status.
-- Accept a Markdown brief or collect: project and reporting period, verified status data and sources, target Confluence page URL/ID and space, section to update, desired status format, and whether to save a draft or publish.
+- Accept a Markdown brief or collect: project and reporting period, verified status data and sources, target Confluence page URL/ID and space, section to update, desired presentation format, and whether to save a draft or publish.
+- If the user has not specified a presentation format, explicitly interview them and ask them to choose narrative text, bullet list, tabular format, or another format; do not assume the default from an existing template.
+- For a tabular format, ask for or propose the columns and confirm how status sections map into rows; for text or bullets, confirm preferred headings only when unclear.
 - Read relevant project and report instructions first; use `create-status-report.agent.md` when its weekly status format applies.
+- When the user selects a different presentation format, preserve the status report's required information and accuracy constraints while adapting its default bullet layout to the explicitly selected format.
 - Interview the user for any missing details that could select the wrong page, replace unrelated content, expose sensitive information, or determine whether the change is published.
 - Never ask the user to paste credentials; use the approved secret manager/environment and least-privilege Confluence permissions.
 - Resolve the exact page and read its current content and version before editing; if the target is ambiguous or inaccessible, stop and request clarification.
