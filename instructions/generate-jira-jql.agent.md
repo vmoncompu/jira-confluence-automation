@@ -1,0 +1,15 @@
+- Apply this workflow when generating or adapting JQL for reporting from a Jira board.
+- Accept a Markdown brief or collect: Jira Cloud/Data Center version, board name/ID or saved-filter JQL, project key, reporting question, sprint/date range, completion and blocker definitions, and any custom field/status names.
+- Read relevant project instructions and the existing Jira connector; when board details are available, inspect the board's saved filter to preserve its scope.
+- Treat a board ID as board metadata, not automatically as a JQL clause; use the board's saved filter or ask for the intended project/filter scope.
+- Ask focused questions when the time window, board scope, completion definition, or custom field mapping could materially change the query; use explicit placeholders rather than guessing.
+- Translate each reporting need into the narrowest read-only JQL query and separate board scope from additional report conditions.
+- Support common needs when relevant: completed issues by sprint or period, open/in-progress sprint work, overdue items, blockers or flagged items, recently created/resolved issues, reopened issues, and issues missing required estimates or mappings.
+- Verify Jira-version support and field/operator/function syntax against authoritative Jira documentation; verify custom field IDs, status names, sprint IDs, and board filter context rather than assuming they are portable.
+- Use parentheses when combining the board filter with additional conditions; make date boundaries and timezone assumptions explicit, and include deterministic ordering when useful.
+- Do not modify a saved board filter or other Jira data; only propose JQL unless the user separately authorizes an external change.
+- If Jira access is available, validate each query through a read-only search and report its result count and any permission or syntax errors; otherwise label it `Not executed` and provide manual validation steps.
+- Return Markdown with one `jql` code block per query, its reporting purpose, assumptions/placeholders, a brief clause explanation, suggested display columns when useful, and validation status.
+- Keep results project-scoped and privacy-minimal; do not create individual productivity reports or include unnecessary personal fields.
+- For story-point reporting, state that estimates are relative and comparisons are within a project/team only; exclude in-progress work when the report requires completed sprints.
+- Never imply that matching JQL proves causation or completeness; identify fields, permissions, history, or data coverage that the query cannot verify.

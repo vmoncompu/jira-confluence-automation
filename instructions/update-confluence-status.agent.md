@@ -1,0 +1,14 @@
+- Apply this workflow when preparing or updating a Confluence page with project status.
+- Accept a Markdown brief or collect: project and reporting period, verified status data and sources, target Confluence page URL/ID and space, section to update, desired status format, and whether to save a draft or publish.
+- Read relevant project and report instructions first; use `create-status-report.agent.md` when its weekly status format applies.
+- Interview the user for any missing details that could select the wrong page, replace unrelated content, expose sensitive information, or determine whether the change is published.
+- Never ask the user to paste credentials; use the approved secret manager/environment and least-privilege Confluence permissions.
+- Resolve the exact page and read its current content and version before editing; if the target is ambiguous or inaccessible, stop and request clarification.
+- Prepare status content from verified inputs only; preserve reporting periods, links, metric definitions, caveats, and missing-data states, and never invent accomplishments or convert unknowns to zero.
+- Preserve unrelated page content and hierarchy; update only the confirmed status section, and avoid duplicate sections or pages.
+- Convert content using Confluence's supported storage representation and escape untrusted text; do not insert raw HTML or assume Markdown is accepted by the API.
+- Save as a draft for review by default; publish only when the user explicitly authorizes publication. Do not send approval emails or notifications unless requested.
+- Use the page's current version and follow the API's version-increment rules; on a version conflict, re-read the latest page and reconcile rather than overwrite concurrent edits.
+- Verify the resulting page, updated section, version, and link; surface API, permission, conversion, and validation failures explicitly without claiming success.
+- Protect credentials and private content in logs; do not include prompts, source code, unnecessary personal data, or individual productivity measures.
+- Return Markdown with the page link, updated section, reporting period, draft/published state, and validation result; if no page can be changed, provide the ready-to-paste content and clearly state that Confluence was not updated.
