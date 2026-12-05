@@ -1,0 +1,10 @@
+- Store reusable, platform-agnostic workflows in `instructions/` as `[verb]-[task].agent.md` files.
+- Keep each instruction focused on one workflow and use concise, actionable bullet points.
+- Before editing an instruction, read it fully; preserve useful content and make targeted updates.
+- Add each instruction to `instructions/main.agent.md` with a one-line purpose and relevant `Keywords`.
+- Keep IDE entry points thin: direct agents to the complete `instructions/main.agent.md` catalog and its linked instructions.
+- For GitHub Copilot, add task-specific prompt wrappers under `.github/prompts/` that reference the matching instruction file.
+- Enable Copilot instruction-file support in `.vscode/settings.json` without removing existing project settings.
+- Use a skill instead of a prose-only instruction when the workflow needs executable scripts, reusable assets, or reference materials.
+- Create only the folders and files required by the selected workflow; do not leave empty scaffolding.
+- Verify every new path and catalog link, then confirm the IDE entry point loads the catalog.
