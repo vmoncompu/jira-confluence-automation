@@ -1,0 +1,12 @@
+- Apply this workflow when a user asks to adapt a report's structure, presentation, or delivery format.
+- Accept a Markdown brief or collect: report purpose, audience, source content/data, reporting period, required sections or metrics, desired output format, interactivity/editability needs, branding/accessibility needs, privacy constraints, and output path.
+- Before formatting, inspect the report and its relevant existing instructions; preserve their factual, privacy, and content requirements unless the user explicitly changes them.
+- Interview the user with focused questions when key requirements are missing; always confirm the audience and ask them to select or approve a suitable format among PowerPoint, HTML, and Excel.
+- Recommend PowerPoint for a concise, presentation-led narrative; HTML for accessible, interactive viewing or filtering; Excel for tabular analysis, calculations, and editable data. Explain trade-offs briefly and let the user decide when the fit is not clear.
+- Ask whether the deliverable should be a new file or an update, the desired location/name, and whether source data or charts may be embedded when those choices affect privacy or usability.
+- Map the report's content to the chosen format before generating it: slides and speaker-ready summaries for PowerPoint; semantic sections, responsive layout, and accessible charts for HTML; clearly named sheets, typed columns, units, and validated formulas for Excel.
+- Keep every claim traceable to supplied report content or data; flag gaps and assumptions instead of inventing facts, results, chart values, or causal explanations.
+- Preserve metric definitions, time periods, units, caveats, and source attribution; do not silently aggregate incompatible populations or replace missing values with zero.
+- Apply relevant accessibility, readability, and privacy controls: use readable contrast and labels, avoid unnecessary personal data, and never include prompts, source code, credentials, or individual productivity measures.
+- Validate the generated format against the requested sections, calculations, links, accessibility, and file type; report unsupported requirements and offer a practical fallback.
+- Return the finished artifact or agreed format specification, plus a concise note of any assumptions, unresolved constraints, and validation performed.

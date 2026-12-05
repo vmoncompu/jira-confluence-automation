@@ -1,0 +1,12 @@
+- Apply this workflow when comparing or selecting a UI framework for presenting the project report or dashboard.
+- Accept input as a Markdown brief or these fields: product/report purpose, audience, required views and interactions, data shape and volume, backend/runtime preferences, deployment environment, security/accessibility needs, budget, timeline, and hard constraints.
+- If the repository contains `project_spec.md` or an equivalent, read it first and treat its requirements as authoritative; ask focused questions only for decisions that could change the recommendation.
+- Separate must-have constraints from preferences, and translate them into explicit evaluation criteria before comparing frameworks.
+- Shortlist two to four viable options, including a lightweight option when appropriate; verify current capabilities and constraints using authoritative, current documentation.
+- Evaluate each option for feature fit, charting and filtering, accessibility, data/export support, hosting compatibility, authentication, privacy, integration with the chosen backend, licensing and operating cost, maintainability, and team skills.
+- Identify hard-constraint failures separately; do not let a high aggregate score hide a failure on security, hosting, or required functionality.
+- Use a transparent comparison matrix with stated criteria and weights when scoring; cite evidence for material claims and label unknowns instead of guessing.
+- Do not implement the selected framework unless the user separately requests implementation.
+- Return Markdown with: recommendation and rationale; comparison matrix; trade-offs and risks; assumptions and unresolved questions; source links and verification date.
+- Keep the recommendation aligned with the project constraints: internally hosted HTML dashboard, completed-period reporting, accessible charts and metric notes, privacy protections, and no team ranking or unsupported causal claims.
+- Do not expose source code, prompts, individual productivity, or unnecessary personal data in the proposed UI; account for authorized access and export privacy when those features are in scope.

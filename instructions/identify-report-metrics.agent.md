@@ -1,0 +1,14 @@
+- Apply this workflow when asked to identify metrics that could be related to a report, outcome, or business question using available data sources.
+- Accept a Markdown brief or provide these inputs: report/question, audience, outcome of interest, reporting period and grain, candidate data sources, known dataset access/schema, and constraints.
+- Inspect repository specifications, data dictionaries, schemas, and available sanitized samples before assuming a dataset exists; distinguish accessible datasets from planned or unverified sources.
+- If dataset availability is unknown, identify the owner/access needed and request a sanitized schema or sample; do not claim a metric is measurable until its fields, coverage, and join keys are confirmed.
+- Translate the report question into measurable outcomes, define the population and reporting grain, and identify plausible related factors without presuming causation.
+- For each candidate metric, map the required fields to a source, check time coverage, completeness, units, unique identifiers, joinability, and aggregation level, and record exclusions or missingness.
+- Prefer metrics with clear definitions, repeatable calculations, sufficient observations, comparable time periods, and traceable source evidence.
+- Assess whether analysis is feasible: check sample size, variation, alignment of time windows, missing data, outliers, and likely confounders; recommend an appropriate association measure only when the data supports it.
+- Separate observed associations from causal claims; describe correlation as association, note confounders and limitations, and do not infer impact from correlation alone.
+- Mark each metric as `Available`, `Partially available`, `Not available`, or `Candidate—validation needed`; never replace missing values with zero or invent sample results.
+- Return Markdown with: concise scope and dataset availability; a metrics table with metric, definition/formula, source fields, grain/window, availability/coverage, proposed relationship, and caveats; then recommended next steps and unresolved data needs.
+- Keep metrics aligned to the report's audience and decision; exclude vanity measures and avoid unsupported composite scores.
+- Protect privacy: do not propose individual productivity metrics, ingest prompts or source code, or expose unnecessary personal data; use approved pseudonymous/project-level joins.
+- For story-point metrics, state that sizing is relative and comparisons are within a project/team only; compare baselines only when scope, definitions, and data coverage are consistent.
