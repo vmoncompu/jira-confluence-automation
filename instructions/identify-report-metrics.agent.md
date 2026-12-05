@@ -1,6 +1,10 @@
 - Apply this workflow when asked to identify metrics that could be related to a report, outcome, or business question using available data sources.
 - Accept a Markdown brief or provide these inputs: report/question, audience, outcome of interest, reporting period and grain, candidate data sources, known dataset access/schema, and constraints.
 - Inspect repository specifications, data dictionaries, schemas, and available sanitized samples before assuming a dataset exists; distinguish accessible datasets from planned or unverified sources.
+- Inventory each required source, including Jira and any other APIs or workbooks, as configured and accessible, configured but credentials/access missing, not identified or configured, or available with schema/coverage unverified.
+- If a needed source is missing, unconfigured, or inaccessible because credentials are absent or invalid, interview the user with focused questions about the source/platform, access owner, API/export availability, and whether they want to configure access or proceed with candidate metrics only.
+- Never ask the user to paste passwords, API tokens, or other secrets; ask only whether credentials are configured in the approved secret manager/environment and who can arrange access.
+- If access cannot be confirmed, do not attempt authenticated requests; label affected metrics `Not available` or `Candidate—validation needed`, and state what source, schema, or access is needed before they can be measured.
 - If dataset availability is unknown, identify the owner/access needed and request a sanitized schema or sample; do not claim a metric is measurable until its fields, coverage, and join keys are confirmed.
 - Translate the report question into measurable outcomes, define the population and reporting grain, and identify plausible related factors without presuming causation.
 - For each candidate metric, map the required fields to a source, check time coverage, completeness, units, unique identifiers, joinability, and aggregation level, and record exclusions or missingness.
