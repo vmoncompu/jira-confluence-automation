@@ -20,3 +20,7 @@ Check this catalog for each task and follow the relevant linked instruction file
   + Keywords: compound interest, calculate interest, compound_interest.py, interest earned
 - [`./create-status-report.agent.md`](./create-status-report.agent.md) — Generate a weekly status report with Accomplishments, Blockers, and Next Week sections. **Battle-tested**
   + Keywords: status report, weekly report
+- [`./use-project-report.agent.md`](./use-project-report.agent.md) — Generate sprint-based project progress reports with Phase 1 metrics (progress, quality, technical debt).
+  + Keywords: project report, sprint report, project_report.py, sprint progress, Phase 1 metrics
+- [`./use-ai-adoption-value-dashboard.agent.md`](./use-ai-adoption-value-dashboard.agent.md) — Generate AI adoption value reports with ROI, costs, maturity levels, and baseline comparisons (Phase 2 metrics).
+  + Keywords: AI adoption, AI value, ROI, AI maturity, ai_adoption_value_dashboard.py, Phase 2 metrics, portfolio report
