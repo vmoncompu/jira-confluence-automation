@@ -16,5 +16,7 @@ Check this catalog for each task and follow the relevant linked instruction file
   + Keywords: update Confluence, Confluence status, project status page, publish status report
 - [`./generate-jira-jql.agent.md`](./generate-jira-jql.agent.md) — Generate and validate JQL queries for common reporting needs from Jira boards.
   + Keywords: generate JQL, Jira board query, Jira reporting query, JQL for sprint report
+- [`./calculate-compound-interest.agent.md`](./calculate-compound-interest.agent.md) — Run the compound-interest calculator and present the final amount and earned interest.
+  + Keywords: compound interest, calculate interest, compound_interest.py, interest earned
 - [`./create-status-report.agent.md`](./create-status-report.agent.md) — Generate a weekly status report with Accomplishments, Blockers, and Next Week sections. **Battle-tested**
   + Keywords: status report, weekly report
